@@ -10,6 +10,8 @@ from scipy.stats import ttest_ind, t
 # Random seed
 np.random.seed(0)
 
+# 1. SIMULATE GAUSSIAN DATA ...................................................
+
 # Two sample t-test
 print("\nTwo sample t-test:\nCompare sample means of two independent groups")
 
@@ -21,6 +23,8 @@ print("\nTwo sample t-test:\nCompare sample means of two independent groups")
 sample1 = np.random.normal(loc = 50, scale = 5, size = 30)
 sample2 = np.random.normal(loc = 55, scale = 5, size = 30)
 
+# 2. PLOT HISTOGRAM  ..........................................................
+
 # Plot observations as histograms
 plt.hist(sample1, bins = 15, alpha = 0.5, color = "blue", label = "Sample 1")
 plt.hist(sample2, bins = 15, alpha = 0.5, color = "red", label = "Sample 2")
@@ -29,6 +33,8 @@ plt.xlabel("Value")
 plt.ylabel("Frequency")
 plt.legend()
 plt.show()
+
+# 3. COMPUTE T-STATISTIC AND P-VALUE ..........................................
 
 # Compute the sample means and standard deviations
 mean1, mean2 = np.mean(sample1), np.mean(sample2)
@@ -49,6 +55,8 @@ t_stat_scipy, p_value_scipy = ttest_ind(sample1, sample2)
 print(f"\nUsing SciPy library:")
 print(f"t-statistic = {t_stat_scipy:.4f}")
 print(f"p-value = {p_value_scipy:.4f}")
+
+# 5. PLOT T-DISTRIBUTION ......................................................
 
 # Parameters for plot t-distribution
 x = np.linspace(-4, 4, 1000) # Range for t-distribution
