@@ -32,7 +32,7 @@ No prior experience on statistics or programming is required for the attendance 
 - The χ2-test for testing normality.
 - Comparing more than two groups. ANOVA.
 
-### Chapter 3. Multiple hypothesis correction
+### Chapter 3. Estimation, likelihood, multiple testing correction
 
 - Significance revisited. Interpretation of p-values.
 - Error types in hypothess testing.
