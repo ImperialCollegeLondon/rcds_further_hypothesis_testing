@@ -2,7 +2,7 @@
 
 ### Dr. Jesús Urtasun Elizari
 
-### Imperial College London - 2025 / 2026
+### Imperial College London - 2026 / 2027
 
 <img src="/readme_figures/grad-school-logo.png">
 
